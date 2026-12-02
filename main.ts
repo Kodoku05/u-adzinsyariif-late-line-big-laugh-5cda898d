@@ -1,3 +1,4 @@
+// Late line, big laugh: a one-line excuse.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
