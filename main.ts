@@ -1,4 +1,4 @@
-// Late line, big laugh: a one-line excuse.
+// Late line, big laugh: the shoe-and-tile excuse.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
