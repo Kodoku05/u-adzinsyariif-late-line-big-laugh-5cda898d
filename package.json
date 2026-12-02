@@ -1,1 +1,6 @@
-{"private": true, "type": "module"}
+{
+  "name": "late-line-big-laugh",
+  "private": true,
+  "type": "module",
+  "description": "One-line excuse entry"
+}
